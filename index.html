@@ -1240,7 +1240,8 @@
       if (phaseT >= 200) {
         state = 'win';
         stopMusic();
-        document.getElementById('win-overlay').classList.remove('hidden');
+        // Skip save-the-date popup — go straight to the registration form
+        window.location.href = REGISTRATION_URL;
       }
     }
   }
