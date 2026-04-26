@@ -1,6 +1,6 @@
 # Affy & Gabby — Wedding Save the Date
 
-A retro 2D platformer wedding invitation. Sultan Affy must rescue Queen Gabby from Bibi the Ostrich across three arenas of Cape Town, ending in a save-the-date reveal.
+A retro 2D platformer wedding invitation. Affy must rescue Queen Gabby from Bibi the Ostrich across three arenas of Cape Town, ending in a save-the-date reveal.
 
 **Wedding date:** 20 March 2027
 **Location:** Cape Town, South Africa
@@ -24,20 +24,6 @@ This is a single static HTML file with no build step.
 3. Import this repository
 4. Vercel auto-detects it as a static site — click Deploy
 5. You get a public URL like `your-project.vercel.app`
-
-### Netlify Drop
-
-1. Go to [app.netlify.com/drop](https://app.netlify.com/drop)
-2. Drag `index.html` onto the page
-3. Get a public URL instantly — no signup needed
-
-## Customize the registration link
-
-Find this line near the bottom of `index.html` inside the `<script>` block:
-
-```js
-const REGISTRATION_URL = 'https://airtable.com/...';
-```
 
 Change to your form's URL and redeploy.
 
