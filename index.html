@@ -1163,7 +1163,7 @@
       }
       // Hit player
       if (state === 'play') {
-        const mBox = { x: m.x - 7, y: m.y - 5, w: 14, h: 10 };
+        const mBox = { x: m.x - 10, y: m.y - 7, w: 22, h: 14 };
         if (rectsHit(mBox, player)) {
           explode(m.x, m.y, 18);
           sfxExplode();
@@ -2088,50 +2088,43 @@
     ctx.translate(x, y);
     ctx.rotate(ang);
 
-    // ===== BIG flag billowing behind the missile =====
-    const wave = Math.sin(performance.now() / 70) * 1.5;
-    const wave2 = Math.sin(performance.now() / 90 + 1) * 1;
-    // pole / line trailing back
-    ctx.fillStyle = '#3a3a3a';
-    ctx.fillRect(-26, -1, 18, 2);
-    // flag cloth — Sultan's banner enlarged
-    ctx.fillStyle = '#7a3a8a';
-    ctx.fillRect(-26, -12 + wave, 18, 10);
-    // light edge stripe
-    ctx.fillStyle = '#9a5aaa';
-    ctx.fillRect(-26, -12 + wave, 18, 2);
-    // shadow stripe
-    ctx.fillStyle = '#5a2a6a';
-    ctx.fillRect(-26, -3 + wave, 18, 1);
-    // gold sigil — stylised ostrich head
-    ctx.fillStyle = '#ffd23f';
-    ctx.fillRect(-21, -8 + wave, 5, 3);
-    ctx.fillRect(-19, -10 + wave, 2, 3);
-    ctx.fillRect(-16, -9 + wave, 1, 1);
-    ctx.fillStyle = '#fff';
-    ctx.fillRect(-19, -9 + wave, 1, 1);
-    // billow tip
-    ctx.fillStyle = '#7a3a8a';
-    ctx.fillRect(-9, -10 + wave2, 1, 6);
-
-    // exhaust flame
+    // exhaust flame (longer)
+    ctx.fillStyle = '#ff4020';
+    ctx.fillRect(-16, -2, 6, 4);
     ctx.fillStyle = '#ff8a20';
-    ctx.fillRect(-8, -1, 4, 2);
+    ctx.fillRect(-12, -3, 5, 6);
     ctx.fillStyle = '#ffd23f';
-    ctx.fillRect(-6, -1, 2, 2);
-    // body
-    ctx.fillStyle = '#2a2a2a';
-    ctx.fillRect(-4, -2, 12, 4);
-    ctx.fillStyle = '#5a5a5a';
-    ctx.fillRect(-4, -2, 12, 1);
-    // tail fin
+    ctx.fillRect(-9, -2, 3, 4);
+    ctx.fillStyle = '#fff8d8';
+    ctx.fillRect(-7, -1, 2, 2);
+    // tail fin (taller)
     ctx.fillStyle = '#4a4a4a';
-    ctx.fillRect(-5, -3, 2, 6);
-    // red warhead tip
+    ctx.fillRect(-7, -7, 3, 14);
+    ctx.fillStyle = '#2a2a2a';
+    ctx.fillRect(-7, -7, 1, 14);
+    // body (larger)
+    ctx.fillStyle = '#2a2a2a';
+    ctx.fillRect(-6, -5, 18, 10);
+    // body top highlight
+    ctx.fillStyle = '#6a6a6a';
+    ctx.fillRect(-6, -5, 18, 2);
+    // body bottom shading
+    ctx.fillStyle = '#1a1a1a';
+    ctx.fillRect(-6, 3, 18, 2);
+    // central band
+    ctx.fillStyle = '#fff';
+    ctx.fillRect(2, -4, 1, 8);
+    // red warhead tip (bigger)
     ctx.fillStyle = '#ff4040';
-    ctx.fillRect(8, -2, 4, 4);
+    ctx.fillRect(12, -5, 7, 10);
     ctx.fillStyle = '#ff8080';
-    ctx.fillRect(8, -2, 4, 1);
+    ctx.fillRect(12, -5, 7, 2);
+    ctx.fillStyle = '#a01010';
+    ctx.fillRect(12, 3, 7, 2);
+    // warhead nose point
+    ctx.fillStyle = '#ff4040';
+    ctx.fillRect(19, -3, 2, 6);
+    ctx.fillRect(21, -1, 1, 2);
     ctx.restore();
   }
 
